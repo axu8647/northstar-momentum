@@ -1,0 +1,9 @@
+{
+ "name": "northstar-momentum",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "bot": "node node/bot.mjs",
+  "bind": "node node/bind.mjs"
+ }
+}
